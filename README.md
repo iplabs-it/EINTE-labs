@@ -10,6 +10,7 @@ Each lab provides a pre-configured network topology that students deploy as ligh
 |---|--------|-------|--------|
 | 1 | `lab1-ospf` | OSPF | Released |
 | 2 | `lab2-bgp` | BGP | Released |
+| 2 | `lab2-bgpmh` | BGP: multihoming, routing policy and route leaks | Released |
 | 3 | `lab3-http` | HTTP | Released |
 | 4 | `lab4-has` | HAS | Released |
 
